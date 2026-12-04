@@ -92,7 +92,8 @@ def request_api(endpoint, params):
                 raise ValueError("잘못된 JSON 구조")
 
             print("응답 최상위 항목:", list(result.keys()))
-
+            print("API 메시지:", str(result.get("msg", "")).replace(OC, "***"))
+            
             time.sleep(1)
             return result
 
