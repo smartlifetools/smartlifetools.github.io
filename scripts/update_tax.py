@@ -83,7 +83,7 @@ def request_api(endpoint, params):
             with urlopen(req, timeout=60) as response:
                 status = response.status
                 raw = response.read().decode("utf-8-sig")
-
+                print("최종 응답 URL:", response.geturl().replace(OC, "***"))
             print("HTTP 상태:", status)
 
             result = json.loads(raw)
