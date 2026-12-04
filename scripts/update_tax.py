@@ -6,10 +6,11 @@ import time
 from pathlib import Path
 from datetime import datetime, timezone, timedelta
 from urllib.parse import urlencode
-from urllib.request import urlopen
+from urllib.request import urlopen, Request
+from urllib.error import HTTPError
 
 # Smart Life Tools
-# 세금 관련 법령 자동 확인 및 변경 이력 관리
+# 세금 관련 법령 자동 수집 및 변경 감지 V2
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -21,6 +22,7 @@ OC = os.environ.get("LAW_API_OC", "").strip()
 
 KST = timezone(timedelta(hours=9))
 NOW = datetime.now(KST).isoformat(timespec="seconds")
+TODAY = datetime.now(KST).strftime("%Y%m%d")
 
 BASE_URL = "https://www.law.go.kr/DRF/"
 
@@ -57,6 +59,10 @@ def save_json(path, data):
     temp.replace(path)
 
 
+def normalize(value):
+    return "".join(str(value or "").split())
+
+
 def request_api(endpoint, params):
     params = dict(params)
     params["OC"] = OC
@@ -66,73 +72,122 @@ def request_api(endpoint, params):
 
     for attempt in range(3):
         try:
-            with urlopen(url, timeout=60) as response:
-                result = json.loads(
-                    response.read().decode("utf-8-sig")
-                )
+            req = Request(
+                url,
+                headers={
+                    "User-Agent": "SmartLifeTools/1.0",
+                    "Accept": "application/json"
+                }
+            )
+
+            with urlopen(req, timeout=60) as response:
+                status = response.status
+                raw = response.read().decode("utf-8-sig")
+
+            print("HTTP 상태:", status)
+
+            result = json.loads(raw)
 
             if not isinstance(result, dict):
-                raise ValueError("잘못된 API 응답")
+                raise ValueError("잘못된 JSON 구조")
+
+            print("응답 최상위 항목:", list(result.keys()))
 
             time.sleep(1)
             return result
 
-        except Exception:
-            if attempt == 2:
-                raise RuntimeError(
-                    "법령 API 호출 실패"
-                ) from None
+        except HTTPError as error:
+            print("HTTP 오류 코드:", error.code)
 
+        except Exception as error:
+            print("응답 처리 오류:", type(error).__name__)
+
+        if attempt < 2:
             time.sleep(3 * (attempt + 1))
+
+    raise RuntimeError("법제처 API 호출 실패")
 
 
 def search_law(name):
-    result = request_api(
-        "lawSearch.do",
-        {
-            "target": "law",
-            "query": name,
-            "display": 100
-        }
-    )
+    for query in ['"' + name + '"', name]:
 
-    laws = result.get("LawSearch", {}).get("law", [])
-
-    if isinstance(laws, dict):
-        laws = [laws]
-
-    matches = [
-        item for item in laws
-        if item.get("법령명한글", "").replace(" ", "")
-        == name.replace(" ", "")
-    ]
-
-    if not matches:
-        raise RuntimeError(
-            f"법령 검색 실패: {name}"
+        result = request_api(
+            "lawSearch.do",
+            {
+                "target": "law",
+                "search": 1,
+                "query": query,
+                "display": 100,
+                "sort": "efdes",
+                "page": 1
+            }
         )
 
-    today = datetime.now(KST).strftime("%Y%m%d")
+        root = result.get("LawSearch")
 
-    effective = [
-        item for item in matches
-        if str(item.get("시행일자", "99999999")) <= today
-    ]
+        if not isinstance(root, dict):
+            print("법령 검색 응답 구조 불일치")
+            continue
 
-    if not effective:
-        raise RuntimeError(
-            f"현행 시행 법령 확인 실패: {name}"
-        )
+        print("검색 응답 항목:", list(root.keys()))
+        print("전체 검색 건수:", root.get("totalCnt"))
 
-    effective.sort(
-        key=lambda x: (
-            str(x.get("시행일자", "")),
-            str(x.get("공포일자", ""))
-        ),
-        reverse=True
+        laws = root.get("law", [])
+
+        if isinstance(laws, dict):
+            laws = [laws]
+
+        if not isinstance(laws, list):
+            continue
+
+        print("반환된 법령 수:", len(laws))
+
+        if laws and isinstance(laws[0], dict):
+            print("법령 데이터 항목:", list(laws[0].keys()))
+
+        matches = []
+
+        for item in laws:
+            if not isinstance(item, dict):
+                continue
+
+            law_name = (
+                item.get("법령명한글")
+                or item.get("법령명_한글")
+                or item.get("법령명")
+                or ""
+            )
+
+            if normalize(law_name) == normalize(name):
+                matches.append(item)
+
+        print("정확한 법령명 일치 건수:", len(matches))
+
+        effective = []
+
+        for item in matches:
+            date = str(
+                item.get("시행일자", "")
+            ).replace("-", "").replace(".", "")
+
+            if len(date) == 8 and date.isdigit():
+                if date <= TODAY:
+                    effective.append(item)
+
+        if effective:
+            effective.sort(
+                key=lambda x: (
+                    str(x.get("시행일자", "")),
+                    str(x.get("공포일자", ""))
+                ),
+                reverse=True
+            )
+
+            return effective[0]
+
+    raise RuntimeError(
+        f"현행법령 검색 실패: {name}"
     )
-
-    return effective[0]
 
 
 def get_law(name):
@@ -183,6 +238,9 @@ def get_law(name):
         raw.encode("utf-8")
     ).hexdigest()
 
+    print("법령 수집 성공:", name)
+    print("시행일:", item.get("시행일자"))
+
     return {
         "name": name,
         "law_id": item.get("법령ID"),
@@ -200,6 +258,8 @@ def main():
             "LAW_API_OC 인증정보가 없습니다."
         )
 
+    print("API 인증정보 등록 확인 완료")
+
     old = load_json(LAWS_FILE, {})
     history = load_json(HISTORY_FILE, [])
 
@@ -212,7 +272,8 @@ def main():
     changes = []
 
     for name in LAW_NAMES:
-        print(f"법령 확인 중: {name}")
+        print("------------------------")
+        print("법령 확인 중:", name)
 
         item = get_law(name)
         before = previous.get(name)
@@ -284,10 +345,10 @@ def main():
         "laws": current
     }
 
-    # 모든 법령 수집 성공 후에만 데이터 저장
     save_json(LAWS_FILE, data)
     save_json(HISTORY_FILE, changes + history)
 
+    print("------------------------")
     print("법령 데이터 수집 완료")
     print("수집 법령 수:", len(current))
     print("법령 변경 건수:", len(changes))
