@@ -99,12 +99,12 @@ def request_api(endpoint, params):
         except HTTPError as error:
             print("HTTP 오류 코드:", error.code)
 
-       except Exception as error:
-    print("응답 처리 오류:", type(error).__name__)
-    reason = str(getattr(error, "reason", ""))
-    if OC:
-        reason = reason.replace(OC, "***")
-    print("상세 오류 원인:", reason)
+        except Exception as error:
+            print("응답 처리 오류:", type(error).__name__)
+            reason = str(getattr(error, "reason", ""))
+            if OC:
+                reason = reason.replace(OC, "***")
+            print("상세 오류 원인:", reason)
 
         if attempt < 2:
             time.sleep(3 * (attempt + 1))
