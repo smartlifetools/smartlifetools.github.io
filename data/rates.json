@@ -1,9 +1,9 @@
 {
   "source": "금융감독원 금융상품 한눈에",
   "source_url": "https://finlife.fss.or.kr/",
-  "last_checked": "2026-12-08T06:47:25+09:00",
-  "last_changed": "2026-12-08T06:47:25+09:00",
-  "count": 4352,
+  "last_checked": "2026-12-09T06:43:51+09:00",
+  "last_changed": "2026-12-09T06:43:51+09:00",
+  "count": 4346,
   "products": [
     {
       "id": "deposit|020000|0010001|WR0001B|12|S|",
@@ -524,14 +524,14 @@
       "bank": "광주은행",
       "product": "미즈월복리정기예금",
       "months": 24,
-      "rate": 3.03,
-      "max_rate": 3.23,
+      "rate": 3.05,
+      "max_rate": 3.25,
       "rate_type": "복리",
       "saving_type": null,
       "conditions": "▶ 최고우대금리 0.2% \n ① 요구불평잔 : 0.2% -300만원이상 0.1%, 500만원이상 0.2%\n ② 신용(체크)카드결제실적 : 0.1% -전월결제금 300만원이상 0.05%, 500만원이상 0.1%",
       "eligibility": "만18세이상 여성으로 실명의 개인 및 개인사업자",
       "disclosure_date": "20261120",
-      "last_changed": "2026-12-08T06:47:25+09:00"
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|020000|0010019|TD11300027000|36|M|",
@@ -540,14 +540,14 @@
       "bank": "광주은행",
       "product": "미즈월복리정기예금",
       "months": 36,
-      "rate": 2.82,
-      "max_rate": 3.02,
+      "rate": 2.83,
+      "max_rate": 3.03,
       "rate_type": "복리",
       "saving_type": null,
       "conditions": "▶ 최고우대금리 0.2% \n ① 요구불평잔 : 0.2% -300만원이상 0.1%, 500만원이상 0.2%\n ② 신용(체크)카드결제실적 : 0.1% -전월결제금 300만원이상 0.05%, 500만원이상 0.1%",
       "eligibility": "만18세이상 여성으로 실명의 개인 및 개인사업자",
       "disclosure_date": "20261120",
-      "last_changed": "2026-12-08T06:47:25+09:00"
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|020000|0010019|TD11300031000|12|S|",
@@ -572,14 +572,14 @@
       "bank": "광주은행",
       "product": "스마트모아Dream정기예금",
       "months": 1,
-      "rate": 2.56,
-      "max_rate": 2.66,
+      "rate": 2.55,
+      "max_rate": 2.65,
       "rate_type": "단리",
       "saving_type": null,
       "conditions": "▶ 1년미만, 1천만원이상 0.10%p\n▶ 1년이상, 1천만원이상 0.20%p",
       "eligibility": "개인 및 개인사업자",
       "disclosure_date": "20261120",
-      "last_changed": "2026-12-08T06:47:25+09:00"
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|020000|0010019|TD11300031000|24|S|",
@@ -588,14 +588,14 @@
       "bank": "광주은행",
       "product": "스마트모아Dream정기예금",
       "months": 24,
-      "rate": 2.93,
-      "max_rate": 3.13,
+      "rate": 2.95,
+      "max_rate": 3.15,
       "rate_type": "단리",
       "saving_type": null,
       "conditions": "▶ 1년미만, 1천만원이상 0.10%p\n▶ 1년이상, 1천만원이상 0.20%p",
       "eligibility": "개인 및 개인사업자",
       "disclosure_date": "20261120",
-      "last_changed": "2026-12-08T06:47:25+09:00"
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|020000|0010019|TD11300031000|36|S|",
@@ -604,14 +604,14 @@
       "bank": "광주은행",
       "product": "스마트모아Dream정기예금",
       "months": 36,
-      "rate": 2.72,
-      "max_rate": 2.92,
+      "rate": 2.73,
+      "max_rate": 2.93,
       "rate_type": "단리",
       "saving_type": null,
       "conditions": "▶ 1년미만, 1천만원이상 0.10%p\n▶ 1년이상, 1천만원이상 0.20%p",
       "eligibility": "개인 및 개인사업자",
       "disclosure_date": "20261120",
-      "last_changed": "2026-12-08T06:47:25+09:00"
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|020000|0010019|TD11300031000|3|S|",
@@ -620,14 +620,14 @@
       "bank": "광주은행",
       "product": "스마트모아Dream정기예금",
       "months": 3,
-      "rate": 2.97,
-      "max_rate": 3.07,
+      "rate": 2.98,
+      "max_rate": 3.08,
       "rate_type": "단리",
       "saving_type": null,
       "conditions": "▶ 1년미만, 1천만원이상 0.10%p\n▶ 1년이상, 1천만원이상 0.20%p",
       "eligibility": "개인 및 개인사업자",
       "disclosure_date": "20261120",
-      "last_changed": "2026-12-08T06:47:25+09:00"
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|020000|0010019|TD11300031000|6|S|",
@@ -908,14 +908,14 @@
       "bank": "전북은행",
       "product": "JB 다이렉트예금통장\n(만기일시지급식)",
       "months": 12,
-      "rate": 3.98,
-      "max_rate": 3.98,
+      "rate": 4.03,
+      "max_rate": 4.03,
       "rate_type": "단리",
       "saving_type": null,
       "conditions": "우대조건\n없음",
       "eligibility": "실명의 개인(임의단체 제외",
-      "disclosure_date": "20261120",
-      "last_changed": "2026-12-05T02:02:00+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|020000|0010022|10-01-20-024-0046-0000|3|S|",
@@ -930,7 +930,7 @@
       "saving_type": null,
       "conditions": "우대조건\n없음",
       "eligibility": "실명의 개인(임의단체 제외",
-      "disclosure_date": "20261120",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -940,14 +940,14 @@
       "bank": "전북은행",
       "product": "JB 다이렉트예금통장\n(만기일시지급식)",
       "months": 6,
-      "rate": 3.85,
-      "max_rate": 3.85,
+      "rate": 3.9,
+      "max_rate": 3.9,
       "rate_type": "단리",
       "saving_type": null,
       "conditions": "우대조건\n없음",
       "eligibility": "실명의 개인(임의단체 제외",
-      "disclosure_date": "20261120",
-      "last_changed": "2026-12-05T02:02:00+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|020000|0010022|10-01-20-024-0059-0000|12|S|",
@@ -956,14 +956,14 @@
       "bank": "전북은행",
       "product": "JB 123 정기예금\n (만기일시지급식)",
       "months": 12,
-      "rate": 3.5,
-      "max_rate": 4.1,
+      "rate": 3.6,
+      "max_rate": 4.2,
       "rate_type": "단리",
       "saving_type": null,
       "conditions": "자동재예치 우대이율\n1회차 0.1%,\n2회차 0.2%,\n3회차 0.3%\n\n(이벤트우대이율)\n2026.5.28~12.31 까지\n1)가입일직전 6개월 동안 당행 원화 정기예금 보유이력이 없는 경우 0.50%\n2.개인(신용)정보 수집/이용 동의한 경우(단, 상품서비스 안내수단 전체 동의한 경우에 한함) 0.10%",
       "eligibility": "실명의 개인 또는 개인사업자 (1인 다계좌 가입 가능함)",
-      "disclosure_date": "20261120",
-      "last_changed": "2026-12-05T02:02:00+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|020000|0010022|10-01-20-024-0063-0000|12|S|",
@@ -978,7 +978,7 @@
       "saving_type": null,
       "conditions": "1. 마케팅동의고객 0.10%",
       "eligibility": "실명의 개인 및 개인사업자",
-      "disclosure_date": "20261120",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -994,7 +994,7 @@
       "saving_type": null,
       "conditions": "1. 마케팅동의고객 0.10%",
       "eligibility": "실명의 개인 및 개인사업자",
-      "disclosure_date": "20261120",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -1010,7 +1010,7 @@
       "saving_type": null,
       "conditions": "1. 마케팅동의고객 0.10%",
       "eligibility": "실명의 개인 및 개인사업자",
-      "disclosure_date": "20261120",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -1026,7 +1026,7 @@
       "saving_type": null,
       "conditions": "1. 마케팅동의고객 0.10%",
       "eligibility": "실명의 개인 및 개인사업자",
-      "disclosure_date": "20261120",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -1036,14 +1036,14 @@
       "bank": "전북은행",
       "product": "JB 다이렉트(자유만기) 예금",
       "months": 12,
-      "rate": 3.98,
-      "max_rate": 3.98,
+      "rate": 4.03,
+      "max_rate": 4.03,
       "rate_type": "단리",
       "saving_type": null,
       "conditions": "우대조건\n없음",
       "eligibility": "실명의 개인(임의단체 제외",
-      "disclosure_date": "20261120",
-      "last_changed": "2026-12-05T02:02:00+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|020000|0010022|10-01-20-024-0068-0000|1|S|",
@@ -1052,14 +1052,14 @@
       "bank": "전북은행",
       "product": "JB 다이렉트(자유만기) 예금",
       "months": 1,
-      "rate": 2.3,
-      "max_rate": 2.3,
+      "rate": 3,
+      "max_rate": 3,
       "rate_type": "단리",
       "saving_type": null,
       "conditions": "우대조건\n없음",
       "eligibility": "실명의 개인(임의단체 제외",
-      "disclosure_date": "20261120",
-      "last_changed": "2026-12-05T02:02:00+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|020000|0010022|10-01-20-024-0068-0000|24|S|",
@@ -1068,14 +1068,14 @@
       "bank": "전북은행",
       "product": "JB 다이렉트(자유만기) 예금",
       "months": 24,
-      "rate": 3.98,
-      "max_rate": 3.98,
+      "rate": 4,
+      "max_rate": 4,
       "rate_type": "단리",
       "saving_type": null,
       "conditions": "우대조건\n없음",
       "eligibility": "실명의 개인(임의단체 제외",
-      "disclosure_date": "20261120",
-      "last_changed": "2026-12-05T02:02:00+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|020000|0010022|10-01-20-024-0068-0000|3|S|",
@@ -1090,7 +1090,7 @@
       "saving_type": null,
       "conditions": "우대조건\n없음",
       "eligibility": "실명의 개인(임의단체 제외",
-      "disclosure_date": "20261120",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -1100,14 +1100,14 @@
       "bank": "전북은행",
       "product": "JB 다이렉트(자유만기) 예금",
       "months": 6,
-      "rate": 3.85,
-      "max_rate": 3.85,
+      "rate": 3.9,
+      "max_rate": 3.9,
       "rate_type": "단리",
       "saving_type": null,
       "conditions": "우대조건\n없음",
       "eligibility": "실명의 개인(임의단체 제외",
-      "disclosure_date": "20261120",
-      "last_changed": "2026-12-05T02:02:00+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|020000|0010024|21001115|12|S|",
@@ -1340,14 +1340,14 @@
       "bank": "중소기업은행",
       "product": "IBK더굴리기통장(실세금리정기예금)",
       "months": 12,
-      "rate": 3.55,
-      "max_rate": 3.55,
+      "rate": 3.54,
+      "max_rate": 3.54,
       "rate_type": "단리",
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "실명의 개인\n(개인사업자 제외)",
-      "disclosure_date": "20261207",
-      "last_changed": "2026-12-05T02:02:00+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|020000|0010026|01211310130|24|S|",
@@ -1356,14 +1356,14 @@
       "bank": "중소기업은행",
       "product": "IBK더굴리기통장(실세금리정기예금)",
       "months": 24,
-      "rate": 3.33,
-      "max_rate": 3.33,
+      "rate": 3.32,
+      "max_rate": 3.32,
       "rate_type": "단리",
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "실명의 개인\n(개인사업자 제외)",
-      "disclosure_date": "20261207",
-      "last_changed": "2026-12-08T06:47:25+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|020000|0010026|01211310130|36|S|",
@@ -1372,14 +1372,14 @@
       "bank": "중소기업은행",
       "product": "IBK더굴리기통장(실세금리정기예금)",
       "months": 36,
-      "rate": 3.23,
-      "max_rate": 3.23,
+      "rate": 3.19,
+      "max_rate": 3.19,
       "rate_type": "단리",
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "실명의 개인\n(개인사업자 제외)",
-      "disclosure_date": "20261207",
-      "last_changed": "2026-12-08T06:47:25+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|020000|0010026|01211310130|6|S|",
@@ -1388,14 +1388,14 @@
       "bank": "중소기업은행",
       "product": "IBK더굴리기통장(실세금리정기예금)",
       "months": 6,
-      "rate": 3.64,
-      "max_rate": 3.64,
+      "rate": 3.63,
+      "max_rate": 3.63,
       "rate_type": "단리",
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "실명의 개인\n(개인사업자 제외)",
-      "disclosure_date": "20261207",
-      "last_changed": "2026-12-08T06:47:25+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|020000|0010026|01211310142|12|S|",
@@ -1410,7 +1410,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "실명의 개인\n(개인사업자 제외)",
-      "disclosure_date": "20261207",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -1426,7 +1426,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "실명의 개인\n(개인사업자 제외)",
-      "disclosure_date": "20261207",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-08T06:47:25+09:00"
     },
     {
@@ -1442,7 +1442,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "실명의 개인\n(개인사업자 제외)",
-      "disclosure_date": "20261207",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-08T06:47:25+09:00"
     },
     {
@@ -1452,14 +1452,14 @@
       "bank": "중소기업은행",
       "product": "IBK굴리기통장(정기예금)",
       "months": 6,
-      "rate": 3.64,
-      "max_rate": 3.64,
+      "rate": 3.63,
+      "max_rate": 3.63,
       "rate_type": "단리",
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "실명의 개인\n(개인사업자 제외)",
-      "disclosure_date": "20261207",
-      "last_changed": "2026-12-08T06:47:25+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|020000|0010030|06492|12|S|",
@@ -2146,7 +2146,7 @@
       "saving_type": null,
       "conditions": "우대조건 없음",
       "eligibility": "만 17세 이상 실명의 개인 및 개인사업자",
-      "disclosure_date": "20261120",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -2162,7 +2162,7 @@
       "saving_type": null,
       "conditions": "우대조건 없음",
       "eligibility": "만 17세 이상 실명의 개인 및 개인사업자",
-      "disclosure_date": "20261120",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -2178,7 +2178,7 @@
       "saving_type": null,
       "conditions": "우대조건 없음",
       "eligibility": "만 17세 이상 실명의 개인 및 개인사업자",
-      "disclosure_date": "20261120",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -2194,103 +2194,7 @@
       "saving_type": null,
       "conditions": "우대조건 없음",
       "eligibility": "만 17세 이상 실명의 개인 및 개인사업자",
-      "disclosure_date": "20261120",
-      "last_changed": "2026-12-05T02:02:00+09:00"
-    },
-    {
-      "id": "deposit|020000|0014674|01013000110000000001|12|S|",
-      "type": "deposit",
-      "group": "은행",
-      "bank": "주식회사 케이뱅크",
-      "product": "코드K 정기예금",
-      "months": 12,
-      "rate": 3.61,
-      "max_rate": 3.61,
-      "rate_type": "단리",
-      "saving_type": null,
-      "conditions": "우대조건 없음",
-      "eligibility": "만 17세 이상 실명의 개인 및 개인사업자",
-      "disclosure_date": "20261120",
-      "last_changed": "2026-12-05T02:02:00+09:00"
-    },
-    {
-      "id": "deposit|020000|0014674|01013000110000000001|1|S|",
-      "type": "deposit",
-      "group": "은행",
-      "bank": "주식회사 케이뱅크",
-      "product": "코드K 정기예금",
-      "months": 1,
-      "rate": 2.9,
-      "max_rate": 2.9,
-      "rate_type": "단리",
-      "saving_type": null,
-      "conditions": "우대조건 없음",
-      "eligibility": "만 17세 이상 실명의 개인 및 개인사업자",
-      "disclosure_date": "20261120",
-      "last_changed": "2026-12-05T02:02:00+09:00"
-    },
-    {
-      "id": "deposit|020000|0014674|01013000110000000001|24|S|",
-      "type": "deposit",
-      "group": "은행",
-      "bank": "주식회사 케이뱅크",
-      "product": "코드K 정기예금",
-      "months": 24,
-      "rate": 3.1,
-      "max_rate": 3.1,
-      "rate_type": "단리",
-      "saving_type": null,
-      "conditions": "우대조건 없음",
-      "eligibility": "만 17세 이상 실명의 개인 및 개인사업자",
-      "disclosure_date": "20261120",
-      "last_changed": "2026-12-05T02:02:00+09:00"
-    },
-    {
-      "id": "deposit|020000|0014674|01013000110000000001|36|S|",
-      "type": "deposit",
-      "group": "은행",
-      "bank": "주식회사 케이뱅크",
-      "product": "코드K 정기예금",
-      "months": 36,
-      "rate": 3.15,
-      "max_rate": 3.15,
-      "rate_type": "단리",
-      "saving_type": null,
-      "conditions": "우대조건 없음",
-      "eligibility": "만 17세 이상 실명의 개인 및 개인사업자",
-      "disclosure_date": "20261120",
-      "last_changed": "2026-12-05T02:02:00+09:00"
-    },
-    {
-      "id": "deposit|020000|0014674|01013000110000000001|3|S|",
-      "type": "deposit",
-      "group": "은행",
-      "bank": "주식회사 케이뱅크",
-      "product": "코드K 정기예금",
-      "months": 3,
-      "rate": 3.3,
-      "max_rate": 3.3,
-      "rate_type": "단리",
-      "saving_type": null,
-      "conditions": "우대조건 없음",
-      "eligibility": "만 17세 이상 실명의 개인 및 개인사업자",
-      "disclosure_date": "20261120",
-      "last_changed": "2026-12-05T02:02:00+09:00"
-    },
-    {
-      "id": "deposit|020000|0014674|01013000110000000001|6|S|",
-      "type": "deposit",
-      "group": "은행",
-      "bank": "주식회사 케이뱅크",
-      "product": "코드K 정기예금",
-      "months": 6,
-      "rate": 3.4,
-      "max_rate": 3.4,
-      "rate_type": "단리",
-      "saving_type": null,
-      "conditions": "우대조건 없음",
-      "eligibility": "만 17세 이상 실명의 개인 및 개인사업자",
-      "disclosure_date": "20261120",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -15874,7 +15778,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -15890,7 +15794,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -15906,7 +15810,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -15922,7 +15826,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -15938,7 +15842,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -15954,7 +15858,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -15970,7 +15874,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -15986,7 +15890,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -16002,7 +15906,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -16018,7 +15922,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -16028,14 +15932,14 @@
       "bank": "안국저축은행",
       "product": "e-정기예금",
       "months": 12,
-      "rate": 4.2,
-      "max_rate": 4.2,
+      "rate": 4.05,
+      "max_rate": 4.05,
       "rate_type": "복리",
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
-      "last_changed": "2026-12-05T02:02:00+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|030300|0010448|24-0002|12|S|",
@@ -16044,14 +15948,14 @@
       "bank": "안국저축은행",
       "product": "e-정기예금",
       "months": 12,
-      "rate": 4.2,
-      "max_rate": 4.2,
+      "rate": 4.05,
+      "max_rate": 4.05,
       "rate_type": "단리",
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
-      "last_changed": "2026-12-05T02:02:00+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|030300|0010448|24-0002|1|M|",
@@ -16066,7 +15970,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -16082,7 +15986,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -16098,7 +16002,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -16114,7 +16018,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -16130,7 +16034,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -16146,7 +16050,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -16162,7 +16066,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -16178,7 +16082,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -16188,14 +16092,14 @@
       "bank": "안국저축은행",
       "product": "정기예금(비대면)",
       "months": 12,
-      "rate": 4.2,
-      "max_rate": 4.2,
+      "rate": 4.05,
+      "max_rate": 4.05,
       "rate_type": "복리",
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
-      "last_changed": "2026-12-05T02:02:00+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|030300|0010448|24-0003|12|S|",
@@ -16204,14 +16108,14 @@
       "bank": "안국저축은행",
       "product": "정기예금(비대면)",
       "months": 12,
-      "rate": 4.2,
-      "max_rate": 4.2,
+      "rate": 4.05,
+      "max_rate": 4.05,
       "rate_type": "단리",
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
-      "last_changed": "2026-12-05T02:02:00+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|030300|0010448|24-0003|1|M|",
@@ -16226,7 +16130,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -16242,7 +16146,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -16258,7 +16162,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -16274,7 +16178,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -16290,7 +16194,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -16306,7 +16210,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -16322,7 +16226,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -16338,7 +16242,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -16354,7 +16258,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -16370,7 +16274,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -16386,7 +16290,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -16402,7 +16306,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -16412,14 +16316,14 @@
       "bank": "안국저축은행",
       "product": "e-회전식정기예금",
       "months": 12,
-      "rate": 4.32,
-      "max_rate": 4.32,
+      "rate": 4.15,
+      "max_rate": 4.15,
       "rate_type": "복리",
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
-      "last_changed": "2026-12-05T02:02:00+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|030300|0010448|24-0005|12|S|",
@@ -16428,14 +16332,14 @@
       "bank": "안국저축은행",
       "product": "e-회전식정기예금",
       "months": 12,
-      "rate": 4.32,
-      "max_rate": 4.32,
+      "rate": 4.15,
+      "max_rate": 4.15,
       "rate_type": "단리",
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
-      "last_changed": "2026-12-05T02:02:00+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|030300|0010448|24-0005|36|M|",
@@ -16444,14 +16348,14 @@
       "bank": "안국저축은행",
       "product": "e-회전식정기예금",
       "months": 36,
-      "rate": 4.32,
-      "max_rate": 4.32,
+      "rate": 4.15,
+      "max_rate": 4.15,
       "rate_type": "복리",
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
-      "last_changed": "2026-12-05T02:02:00+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|030300|0010448|24-0005|36|S|",
@@ -16460,14 +16364,14 @@
       "bank": "안국저축은행",
       "product": "e-회전식정기예금",
       "months": 36,
-      "rate": 4.32,
-      "max_rate": 4.32,
+      "rate": 4.15,
+      "max_rate": 4.15,
       "rate_type": "단리",
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
-      "last_changed": "2026-12-05T02:02:00+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|030300|0010448|24-0006|12|M|",
@@ -16476,14 +16380,14 @@
       "bank": "안국저축은행",
       "product": "회전식정기예금(비대면)",
       "months": 12,
-      "rate": 4.32,
-      "max_rate": 4.32,
+      "rate": 4.15,
+      "max_rate": 4.15,
       "rate_type": "복리",
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
-      "last_changed": "2026-12-05T02:02:00+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|030300|0010448|24-0006|12|S|",
@@ -16492,14 +16396,14 @@
       "bank": "안국저축은행",
       "product": "회전식정기예금(비대면)",
       "months": 12,
-      "rate": 4.32,
-      "max_rate": 4.32,
+      "rate": 4.15,
+      "max_rate": 4.15,
       "rate_type": "단리",
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
-      "last_changed": "2026-12-05T02:02:00+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|030300|0010448|24-0006|36|M|",
@@ -16508,14 +16412,14 @@
       "bank": "안국저축은행",
       "product": "회전식정기예금(비대면)",
       "months": 36,
-      "rate": 4.32,
-      "max_rate": 4.32,
+      "rate": 4.15,
+      "max_rate": 4.15,
       "rate_type": "복리",
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
-      "last_changed": "2026-12-05T02:02:00+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|030300|0010448|24-0006|36|S|",
@@ -16524,14 +16428,14 @@
       "bank": "안국저축은행",
       "product": "회전식정기예금(비대면)",
       "months": 36,
-      "rate": 4.32,
-      "max_rate": 4.32,
+      "rate": 4.15,
+      "max_rate": 4.15,
       "rate_type": "단리",
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
-      "last_changed": "2026-12-05T02:02:00+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|030300|0010449|NY240001|12|M|",
@@ -24892,14 +24796,14 @@
       "bank": "CK저축은행",
       "product": "정기예금(인터넷,모바일,비대면)",
       "months": 12,
-      "rate": 4.32,
-      "max_rate": 4.32,
+      "rate": 4.28,
+      "max_rate": 4.28,
       "rate_type": "복리",
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
-      "last_changed": "2026-12-05T02:02:00+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|030300|0010478|240003|12|S|",
@@ -24908,14 +24812,14 @@
       "bank": "CK저축은행",
       "product": "정기예금(인터넷,모바일,비대면)",
       "months": 12,
-      "rate": 4.32,
-      "max_rate": 4.32,
+      "rate": 4.28,
+      "max_rate": 4.28,
       "rate_type": "단리",
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
-      "last_changed": "2026-12-05T02:02:00+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|030300|0010478|240003|1|M|",
@@ -24930,7 +24834,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -24946,7 +24850,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -24962,7 +24866,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -24978,7 +24882,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -24994,7 +24898,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -25010,7 +24914,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -25026,7 +24930,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -25042,7 +24946,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -25058,7 +24962,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -25074,7 +24978,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -25090,7 +24994,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -25106,7 +25010,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -25122,7 +25026,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -25138,7 +25042,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -25154,7 +25058,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -25170,7 +25074,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -25186,7 +25090,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -25202,7 +25106,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -25218,7 +25122,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -25234,7 +25138,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -25250,7 +25154,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -25266,7 +25170,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -25282,7 +25186,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -25298,7 +25202,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -25314,7 +25218,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -25330,7 +25234,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -25346,7 +25250,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -25362,7 +25266,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -25378,7 +25282,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -25394,7 +25298,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -25410,7 +25314,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -25426,7 +25330,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -25442,7 +25346,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -25458,7 +25362,7 @@
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -33564,14 +33468,14 @@
       "bank": "머스트삼일저축은행",
       "product": "e-정기예금",
       "months": 12,
-      "rate": 4,
-      "max_rate": 4,
+      "rate": 4.2,
+      "max_rate": 4.2,
       "rate_type": "복리",
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
-      "last_changed": "2026-12-05T02:02:00+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|030300|0010556|240010|12|S|",
@@ -33580,14 +33484,14 @@
       "bank": "머스트삼일저축은행",
       "product": "e-정기예금",
       "months": 12,
-      "rate": 4,
-      "max_rate": 4,
+      "rate": 4.2,
+      "max_rate": 4.2,
       "rate_type": "단리",
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
-      "last_changed": "2026-12-05T02:02:00+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|030300|0010556|240010|6|M|",
@@ -33596,14 +33500,14 @@
       "bank": "머스트삼일저축은행",
       "product": "e-정기예금",
       "months": 6,
-      "rate": 4,
-      "max_rate": 4,
+      "rate": 4.35,
+      "max_rate": 4.35,
       "rate_type": "복리",
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
-      "last_changed": "2026-12-05T02:02:00+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|030300|0010556|240010|6|S|",
@@ -33612,14 +33516,14 @@
       "bank": "머스트삼일저축은행",
       "product": "e-정기예금",
       "months": 6,
-      "rate": 4,
-      "max_rate": 4,
+      "rate": 4.35,
+      "max_rate": 4.35,
       "rate_type": "단리",
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
-      "last_changed": "2026-12-05T02:02:00+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|030300|0010556|240013|12|M|",
@@ -33628,14 +33532,14 @@
       "bank": "머스트삼일저축은행",
       "product": "비대면정기예금",
       "months": 12,
-      "rate": 4,
-      "max_rate": 4,
+      "rate": 4.2,
+      "max_rate": 4.2,
       "rate_type": "복리",
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
-      "last_changed": "2026-12-05T02:02:00+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|030300|0010556|240013|12|S|",
@@ -33644,14 +33548,14 @@
       "bank": "머스트삼일저축은행",
       "product": "비대면정기예금",
       "months": 12,
-      "rate": 4,
-      "max_rate": 4,
+      "rate": 4.2,
+      "max_rate": 4.2,
       "rate_type": "단리",
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
-      "last_changed": "2026-12-05T02:02:00+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|030300|0010556|240013|6|M|",
@@ -33660,14 +33564,14 @@
       "bank": "머스트삼일저축은행",
       "product": "비대면정기예금",
       "months": 6,
-      "rate": 4,
-      "max_rate": 4,
+      "rate": 4.35,
+      "max_rate": 4.35,
       "rate_type": "복리",
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
-      "last_changed": "2026-12-05T02:02:00+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|030300|0010556|240013|6|S|",
@@ -33676,14 +33580,14 @@
       "bank": "머스트삼일저축은행",
       "product": "비대면정기예금",
       "months": 6,
-      "rate": 4,
-      "max_rate": 4,
+      "rate": 4.35,
+      "max_rate": 4.35,
       "rate_type": "단리",
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
-      "last_changed": "2026-12-05T02:02:00+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|030300|0010556|240015|36|M|",
@@ -33692,14 +33596,14 @@
       "bank": "머스트삼일저축은행",
       "product": "비대면회전식정기예금(복리)",
       "months": 36,
-      "rate": 4,
-      "max_rate": 4,
+      "rate": 4.2,
+      "max_rate": 4.2,
       "rate_type": "복리",
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
-      "last_changed": "2026-12-05T02:02:00+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|030300|0010556|240015|36|S|",
@@ -33708,14 +33612,14 @@
       "bank": "머스트삼일저축은행",
       "product": "비대면회전식정기예금(복리)",
       "months": 36,
-      "rate": 4,
-      "max_rate": 4,
+      "rate": 4.2,
+      "max_rate": 4.2,
       "rate_type": "단리",
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
-      "last_changed": "2026-12-05T02:02:00+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|030300|0010556|240016|36|M|",
@@ -33724,14 +33628,14 @@
       "bank": "머스트삼일저축은행",
       "product": "e-회전식정기예금(복리)",
       "months": 36,
-      "rate": 4,
-      "max_rate": 4,
+      "rate": 4.2,
+      "max_rate": 4.2,
       "rate_type": "복리",
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
-      "last_changed": "2026-12-05T02:02:00+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|030300|0010556|240016|36|S|",
@@ -33740,14 +33644,14 @@
       "bank": "머스트삼일저축은행",
       "product": "e-회전식정기예금(복리)",
       "months": 36,
-      "rate": 4,
-      "max_rate": 4,
+      "rate": 4.2,
+      "max_rate": 4.2,
       "rate_type": "단리",
       "saving_type": null,
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
-      "last_changed": "2026-12-05T02:02:00+09:00"
+      "disclosure_date": "20261208",
+      "last_changed": "2026-12-09T06:43:51+09:00"
     },
     {
       "id": "deposit|030300|0010560|C614001|12|M|",
@@ -54130,7 +54034,7 @@
       "saving_type": "정액적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -54146,7 +54050,7 @@
       "saving_type": "정액적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -54162,7 +54066,7 @@
       "saving_type": "정액적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -54178,7 +54082,7 @@
       "saving_type": "정액적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -54194,7 +54098,7 @@
       "saving_type": "정액적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -54210,7 +54114,7 @@
       "saving_type": "정액적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -54226,7 +54130,7 @@
       "saving_type": "정액적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -54242,7 +54146,7 @@
       "saving_type": "정액적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -54258,7 +54162,7 @@
       "saving_type": "정액적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -54274,7 +54178,7 @@
       "saving_type": "정액적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -54290,7 +54194,7 @@
       "saving_type": "정액적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -54306,7 +54210,7 @@
       "saving_type": "정액적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -54322,7 +54226,7 @@
       "saving_type": "정액적립식",
       "conditions": "없음",
       "eligibility": "만19세미만 미성년자",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -54338,7 +54242,7 @@
       "saving_type": "정액적립식",
       "conditions": "없음",
       "eligibility": "만19세미만 미성년자",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -54354,7 +54258,7 @@
       "saving_type": "정액적립식",
       "conditions": "없음",
       "eligibility": "만19세미만 미성년자",
-      "disclosure_date": "20261130",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -57858,7 +57762,7 @@
       "saving_type": "자유적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -57874,7 +57778,7 @@
       "saving_type": "정액적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -57890,7 +57794,7 @@
       "saving_type": "자유적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -57906,7 +57810,7 @@
       "saving_type": "정액적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -57922,7 +57826,7 @@
       "saving_type": "자유적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -57938,7 +57842,7 @@
       "saving_type": "정액적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -57954,7 +57858,7 @@
       "saving_type": "자유적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -57970,7 +57874,7 @@
       "saving_type": "정액적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -57986,7 +57890,7 @@
       "saving_type": "자유적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -58002,7 +57906,7 @@
       "saving_type": "정액적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -58018,7 +57922,7 @@
       "saving_type": "자유적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -58034,7 +57938,7 @@
       "saving_type": "정액적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -58050,7 +57954,7 @@
       "saving_type": "자유적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -58066,7 +57970,7 @@
       "saving_type": "정액적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -58082,7 +57986,7 @@
       "saving_type": "자유적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -58098,7 +58002,7 @@
       "saving_type": "정액적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -58114,7 +58018,7 @@
       "saving_type": "자유적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -58130,7 +58034,7 @@
       "saving_type": "정액적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -58146,7 +58050,7 @@
       "saving_type": "자유적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -58162,7 +58066,7 @@
       "saving_type": "정액적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -58178,7 +58082,7 @@
       "saving_type": "자유적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -58194,7 +58098,7 @@
       "saving_type": "정액적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -58210,7 +58114,7 @@
       "saving_type": "자유적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -58226,7 +58130,7 @@
       "saving_type": "정액적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -58242,7 +58146,7 @@
       "saving_type": "자유적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -58258,7 +58162,7 @@
       "saving_type": "정액적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -58274,7 +58178,7 @@
       "saving_type": "자유적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -58290,7 +58194,7 @@
       "saving_type": "정액적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -58306,7 +58210,7 @@
       "saving_type": "자유적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -58322,7 +58226,7 @@
       "saving_type": "정액적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -58338,7 +58242,7 @@
       "saving_type": "자유적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
@@ -58354,7 +58258,7 @@
       "saving_type": "정액적립식",
       "conditions": "없음",
       "eligibility": "제한없음",
-      "disclosure_date": "20261203",
+      "disclosure_date": "20261208",
       "last_changed": "2026-12-05T02:02:00+09:00"
     },
     {
