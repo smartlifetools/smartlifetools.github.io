@@ -42,10 +42,11 @@ def fetch_rates(kind, group):
         try:
             with urlopen(url, timeout=60) as response:
                 result = json.load(response)["result"]
-        except Exception:
-            raise RuntimeError(
-                "금융감독원 API 호출 실패"
-            ) from None
+        except Exception as error:
+            print("API 오류 유형:", type(error).__name__)
+            print("HTTP 오류 코드:", getattr(error, "code", None))
+            print("접속 오류 번호:", getattr(getattr(error, "reason", None), "errno", None))
+            raise RuntimeError("금융감독원 API 호출 실패") from None
 
         if str(result.get("err_cd")) != "000":
             raise RuntimeError("API 응답 오류")
