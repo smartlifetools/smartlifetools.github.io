@@ -62,14 +62,17 @@ def save_json(path, data):
 def normalize(value):
     return "".join(str(value or "").split())
 
-
 def request_api(endpoint, params):
     params = dict(params)
-    params["OC"] = OC
-    params["type"] = "JSON"
+    target = params.pop("target")
+    params = {
+        "OC": OC,
+        "target": target,
+        "type": "JSON",
+        **params
+    }
 
     url = BASE_URL + endpoint + "?" + urlencode(params)
-
     for attempt in range(3):
         try:
             req = Request(
